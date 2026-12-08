@@ -1,4 +1,4 @@
-![Limpiador de metadatos](docs/portada-limpiador.webp)
+![Limpiador de metadatos: una prueba con MP3 pasó de cuatro etiquetas detectadas a cero](docs/portada-limpiador-terminal.webp)
 
 # LIMPIADOR DE METADATOS
 
